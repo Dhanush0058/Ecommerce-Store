@@ -1,15 +1,50 @@
 # Growth Ecommerce Store Global — Admin Dashboard
 
-Production-quality, responsive SaaS admin dashboard for **Growth Ecommerce Store Global** (organic cosmetics, skincare, hair care, and wellness).
+Production-quality, responsive SaaS administrative dashboard for **Growth Ecommerce Store Global** (organic cosmetics, skincare, hair care, and wellness).
 
-## Tech Stack
+---
 
-- **Frontend:** React 19, TypeScript, Vite, Tailwind CSS v4, shadcn/ui (Radix UI primitives), Lucide React
-- **Data Visualization:** Recharts
-- **Data Fetching & Caching:** TanStack Query v5
-- **Tables:** TanStack Table v8
-- **Forms & Validation:** React Hook Form + Zod
-- **Dates:** date-fns
+## Dashboard Preview
+
+### Overview Dashboard
+![Overview Dashboard](docs/screenshots/overview.jpg)
+
+### Sales Analytics
+![Sales Analytics](docs/screenshots/sales-analytics.png)
+
+### Transactions Management
+![Transactions Management](docs/screenshots/transactions.jpg)
+
+### Product Analytics
+![Product Analytics](docs/screenshots/products.png)
+
+### Customer Analytics
+![Customer Analytics](docs/screenshots/customers.png)
+
+### Reports & Exports
+![Reports and Exports](docs/screenshots/reports.png)
+
+---
+
+## UI & Core Dependencies
+
+| Package | Version | Purpose |
+| --- | --- | --- |
+| `react` / `react-dom` | `^19.3.1` | Core UI runtime |
+| `typescript` | `~7.0.2` | Strict static typing |
+| `vite` | `^8.4.0` | Build tool & dev server |
+| `tailwindcss` / `@tailwindcss/vite` | `^4.3.5` | Utility-first styling & organic wellness theme |
+| `@radix-ui/react-*` (`dialog`, `dropdown-menu`, `select`, `tabs`, `tooltip`, `slot`, `checkbox`, `popover`) | `^1.x`–`^2.x` | Accessible shadcn/ui headless primitives |
+| `lucide-react` | `^1.88.0` | Iconography |
+| `recharts` | `^3.11.3` | Responsive revenue, orders, product, and payment charts |
+| `@tanstack/react-query` | `^5.108.6` | Server state caching, cancellation, and refetching |
+| `@tanstack/react-table` | `^8.21.2` | Headless table engine with server-side pagination & sorting |
+| `react-hook-form` + `zod` + `@hookform/resolvers` | `^7.93.0` / `^4.6.7` | Form handling and schema validation |
+| `date-fns` | `^4.4.0` | Date range presets and formatting |
+| `react-router-dom` | `^7.18.7` | Client-side routing & protected routes |
+| `class-variance-authority` / `clsx` / `tailwind-merge` | `^0.7.1` / `^2.1.1` / `^3.7.3` | Component variant & class composition |
+
+---
 
 ## Setup & Development
 
@@ -31,6 +66,13 @@ Production-quality, responsive SaaS admin dashboard for **Growth Ecommerce Store
    ```bash
    npm run build
    ```
+5. Preview production build / run linter:
+   ```bash
+   npm run preview
+   npm run lint
+   ```
+
+---
 
 ## Switching from Demo Mode to Live Backend
 
