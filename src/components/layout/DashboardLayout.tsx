@@ -2,7 +2,6 @@ import * as React from 'react'
 import { Outlet } from 'react-router-dom'
 import { Header } from '@/components/layout/Header'
 import { Sidebar } from '@/components/layout/Sidebar'
-import { DemoModeBanner } from '@/components/shared/DemoModeBanner'
 
 export function DashboardLayout() {
   const [sidebarCollapsed, setSidebarCollapsed] = React.useState(false)
@@ -18,7 +17,6 @@ export function DashboardLayout() {
       />
 
       <div className="flex min-w-0 flex-1 flex-col">
-        <DemoModeBanner />
         <Header onOpenMobileNav={() => setMobileNavOpen(true)} />
         <main className="flex-1 p-4 sm:p-6">
           <div className="mx-auto max-w-[1440px] space-y-6">
